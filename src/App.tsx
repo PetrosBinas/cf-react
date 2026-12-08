@@ -1,22 +1,41 @@
-import ClassComponent from "./components/ClassComponent";
+import ClassComponent from "./components/ClassComponent.tsx";
 import FunctionalComponent from "./components/FunctionalComponent.tsx";
 import ArrowFunctionalComponent from "./components/ArrowFunctionalComponent.tsx";
 import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalComponentWithProps.tsx";
 import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalComponentWithPropsType.tsx";
+import Card from "./components/Card.tsx";
 
 function App() {
 
-  return (
-      <>
-          <ClassComponent/>
-          <FunctionalComponent/>
-          <ArrowFunctionalComponent/>
-          <ArrowFunctionalComponentWithProps title="I am an Arrow Functional Component with Props"/>
-          <ArrowFunctionalComponentWithPropsType
-              title="I am an Arrow Functional Component with Props"
-              description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet enim ex optio? Adipisci esse ipsum labore omnis placeat quas repellendus sunt veniam. Alias, animi aut doloremque ea est exercitationem ipsum iure laboriosam omnis reprehenderit similique soluta veniam voluptas? Eligendi fugiat iste laborum possimus repellendus! Aperiam earum neque perspiciatis repellat suscipit! Eligendi, harum, ipsam? Aperiam architecto at, autem blanditiis dolore ducimus est eum expedita harum inventore libero nostrum, quam quasi, quod ullam? Amet distinctio eligendi error eveniet excepturi, expedita fugit illum iure libero molestias mollitia nobis non nulla odio pariatur quas qui quia quisquam quod sit tempore ut vitae voluptate voluptatum?"
-          />
-      </>
-  )
+    return (
+        <>
+
+            <ClassComponent />
+            <FunctionalComponent />
+            <ArrowFunctionalComponent />
+            <ArrowFunctionalComponentWithProps title="I am an Arrow Functional Component with Props"/>
+            <ArrowFunctionalComponentWithPropsType
+                title="I am an Arrow Functional Component with Props"
+                description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,
+        earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis
+        dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus
+        nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!
+        Amet beatae culpa cupiditate dicta doloremque earum excepturi harum impedit incidunt ipsam iste
+        itaque, laudantium libero modi mollitia nihil, nulla placeat quasi ratione recusandae rem sapiente,
+        ut veritatis! Aliquam at atque distinctio eum eveniet hic, ipsa minima necessitatibus nulla odio
+        pariatur quam quia quos sed temporibus ut vel? Nesciunt omnis, voluptate."
+            />
+            <Card
+                title="I am an Arrow Functional Component with Props"
+                description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet at commodi deserunt,
+        earum enim sit voluptatem! Ab accusantium alias aliquam aliquid architecto consectetur debitis
+        dolore dolorem dolores dolorum enim fugiat fugit illo ipsam, laborum molestiae natus necessitatibus
+        nulla odio officia officiis placeat quae quas suscipit tempora temporibus vitae voluptates!"
+            >
+                <p>This is a Component Composition</p>
+            </Card>
+        </>
+    )
 }
+
 export default App

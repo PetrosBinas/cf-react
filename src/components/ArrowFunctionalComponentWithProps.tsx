@@ -1,6 +1,5 @@
-
 interface Props {
-    title: string;
+    title?: string; // ? <- optional
 }
 
 const ArrowFunctionalComponentWithProps = ({title}: Props) => {
